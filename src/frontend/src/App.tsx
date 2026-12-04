@@ -327,7 +327,7 @@ const defaultContent: PortfolioContent = {
       summary:
         "A browser-based RPG-style learning simulation where players investigate workplace performance problems, inspect evidence, talk to stakeholders, and decide whether training is really the right answer.",
       result:
-        "Demonstrates performance consulting judgment through two playable cases: new-hire ramp and stalled sales demo conversion, with earned business-impact canvases and reviewer-facing evidence boundaries.",
+        "Demonstrates performance consulting through the playable Atlas Pro sales case: investigate stalled deals, evaluate evidence with Leo and Maya, and send leadership a recommendation grounded in the findings.",
       tags: [
         "Performance consulting",
         "Sales enablement",
